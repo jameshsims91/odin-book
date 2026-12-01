@@ -14,7 +14,7 @@ gem "webpush"
 gem "pagy", "~> 9.3"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.0", ">= 8.0.4"
+gem "puma", "~> 8.1"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
